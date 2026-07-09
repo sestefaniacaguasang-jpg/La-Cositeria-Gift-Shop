@@ -1,0 +1,694 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo Completo | La Cositería</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="catalogo-page">
+
+    <header class="main-header">
+        <div class="header-container">
+            <a href="index.html" class="brand" style="text-decoration: none;">
+                     <img src="imagenes/logo.png" alt="Logo La Cositería" class="logo-img">
+                <div class="brand-text">
+                    <h1>La Cositería</h1>
+                    <span>Detalles hechos <span class="resaltado-amor">con amor</span></span>
+                </div>
+            </a>
+            
+            <nav class="nav-menu" id="navMenu">
+                <a href="index.html#inicio" class="nav-link">Inicio</a>
+                <a href="index.html#nosotros" class="nav-link">Quiénes Somos</a>
+                <a href="index.html#destacados" class="nav-link">Destacados</a>
+                <a href="index.html#contacto" class="nav-link">Contacto</a>
+            </nav>
+
+            <div class="header-actions">
+                <button id="cart-toggle" class="action-btn cart-btn">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count">0</span>
+                </button>
+                <button id="theme-toggle" class="action-btn">
+    <i class="fas fa-moon"></i>
+</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="container section-padding" style="margin-top: 100px;">
+        <h2 class="section-title" id="catalogo-title">Nuestro Catálogo Completo</h2>
+        <p class="section-subtitle">Explora todos nuestros hermosos detalles disponibles</p>
+
+        <div class="filter-container">
+            <button class="filter-btn active" data-filter="all">Todos</button>
+            <button class="filter-btn" data-filter="peluches">Peluches</button>
+            <button class="filter-btn" data-filter="pijamas">Pijamas</button>
+            <button class="filter-btn" data-filter="otros">Otros</button>
+        </div>
+
+        <div class="products-grid">
+            
+            <div class="product-card catalog-item" data-category="peluches">
+                <div class="product-img-container">
+                        <img src="imagenes/lotso1.png" alt="lotso acostado">
+                    </div>
+                    <div class="product-thumbnails">
+            <img src="imagenes/lotso1.png" alt="Vista 1" class="thumb-img active">
+            <img src="imagenes/lotso2.png" alt="Vista 2" class="thumb-img">
+            <img src="imagenes/lotso3.png" alt="Vista 3" class="thumb-img">
+        </div>
+                <div class="product-info">
+                    <h3>Lotso acostado</h3>
+                    <p class="product-desc">Peluche ultra suave,el abrazo más dulce...
+                        Ahora en versió dormilón.</p>
+                    <div class="product-meta">
+                        <span class="price">$100,000</span>
+                       <button
+                       class="btn-add-cart"
+                       data-id="p1"
+                       data-name="Lotso acostado"
+                       data-price="100000"
+                     data-img="imagenes/lotso1.png">
+                     <i class="fas fa-shopping-cart"></i> Añadir al Carrito
+                       </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card catalog-item" data-category="pijamas">
+               <div class="product-img-container">
+                        <img src="imagenes/pijama1.png" alt="Pijama de Snoopy">
+                    </div>
+                     <div class="product-thumbnails">
+            <img src="imagenes/pijama1.png" alt="Vista 1" class="thumb-img active">
+            <img src="imagenes/pijama1.png" alt="Vista 2" class="thumb-img">
+            <img src="imagenes/pijama1.png" alt="Vista 3" class="thumb-img">
+                    </div>
+               <div class="product-info">
+                        <h3>Pijama de Snoopy</h3>
+                        <p class="product-desc">Pijama fresca de dos piezas,
+                             diseño delicado.</p>
+                        <div class="product-options">
+                        <label>Talla:</label>
+                         <select class="product-size">
+                               <option value="S">S</option>
+                               <option value="M">M</option>
+                               <option value="L">L</option>
+                               <option value="XL">XL</option>
+                                </select>
+                                </div>
+                        <div class="product-meta">
+                            <span class="price">$76,000</span>
+                            <button class="btn-add-cart" 
+                              data-id="p2" 
+                              data-name="Pijama de Snoopy" 
+                              data-price="76000" 
+                              data-img="imagenes/pijama1.png">
+                              <i class="fas fa-shopping-cart"></i> Añadir al Carrito
+                            </button>
+                        </div>
+                    </div>
+            </div>
+
+            <div class="product-card catalog-item" data-category="peluches">
+                
+                    <div class="product-img-container">
+                        <img src="imagenes/jochi1.png" alt="Mario Bros">
+                    </div>
+
+
+                    <div class="product-thumbnails">
+            <img src="imagenes/jochi1.png" alt="Vista 1" class="thumb-img active">
+            <img src="imagenes/jochi2.png" alt="Vista 2" class="thumb-img">
+            <img src="imagenes/jochi3.png" alt="Vista 2" class="thumb-img">            
+                    </div>
+
+                    <div class="product-info">
+                        <h3>Mario Bros</h3>
+                        <p class="product-desc">Demasiado Tierno Para dejarlo ir...
+                             Yoshi llegó para robar corazónes.
+                            
+                             Tamaño:Grande
+                            </p>
+                        <div class="product-meta">
+                            <span class="price">$60,000</span>
+                            <button class="btn-add-cart" 
+                               data-id="p3" 
+                               data-name="Mario Bros" 
+                               data-price="60000" 
+                               data-img="imagenes/jochi1.png">
+                               <i class="fas fa-shopping-cart"></i> Añadir al Carrito
+                            </button>
+                        </div>
+                    </div>
+            </div>
+
+            <div class="product-card catalog-item" data-category="otros">
+                
+                    <div class="product-img-container">
+                        <img src="imagenes/pantufras.png" alt="Pantuflas Kuromi">
+                    </div>
+                    <div class="product-thumbnails">
+                    <img src="imagenes/pantufras.png" alt="Vista 1" class="thumb-img active">
+                    </div>
+                    <div class="product-info">
+                        <h3>Pantuflas Kuromi</h3>
+                        <p class="product-desc">💜 Pantuflas Kuromi: suaves, cómodas y 
+                            con todo el estilo travieso que amas. ¡Perfectas para consentir tus pies! ✨
+                        </p>
+                        <div class="product-meta">
+                            <span class="price">$55,000</span>
+                            <button class="btn-add-cart" 
+                              data-id="p4" 
+                              data-name="Pantuflas Kuromi" 
+                              data-price="55000" 
+                              data-img="imagenes/pantufras.png">
+                              <i class="fas fa-shopping-cart"></i> Añadir al Carrito
+                            </button>
+                        </div>
+                    </div>
+            </div>
+
+            <div class="product-card catalog-item" data-category="otros">
+                
+                    <div class="product-img-container">
+                        <img src="imagenes/sulibolso1.png" alt="Sullivan bebé">
+                    </div>
+                    <div class="product-thumbnails">
+            <img src="imagenes/sulibolso1.png" alt="Vista 1" class="thumb-img active">
+            <img src="imagenes/sulibolso2.png" alt="Vista 2" class="thumb-img">         
+                    </div>
+                    <div class="product-info">
+                        <h3>Sullivan bebé</h3>
+                        <p class="product-desc">Abraza, cubre y carga.... Todo en un solo peluche.💙
+                        Sullivan bebé incluye una manta, y lo puedes usar como bolso o peluche 
+                        decorativo. 🥺😍
+                        </p>
+                        <div class="product-meta">
+                            <span class="price">$105,000</span>
+                            <button class="btn-add-cart" 
+                              data-id="p5" 
+                              data-name="Sullivan bebé" 
+                              data-price="105000" 
+                              data-img="imagenes/sulibolso1.png">
+                              <i class="fas fa-shopping-cart"></i> Añadir al Carrito
+                            </button>
+                        </div>
+                    </div>
+            </div>
+           <div class="product-card catalog-item" data-category="pijamas">
+               <div class="product-img-container">
+                        <img src="imagenes/pijama2.png" alt="Pijama de lotso">
+                    </div>
+                     <div class="product-thumbnails">
+            <img src="imagenes/pijama2.png" alt="Vista 1" class="thumb-img active">
+            <img src="imagenes/pijama2.png" alt="Vista 2" class="thumb-img">
+            <img src="imagenes/pijama2.png" alt="Vista 3" class="thumb-img">
+                    </div>
+               <div class="product-info">
+                        <h3>Pijama de lotso</h3>
+                        <p class="product-desc">Pijama fresca de dos piezas,
+                             diseño delicado.</p>
+                        <div class="product-options">
+                        <label>Talla:</label>
+                         <select class="product-size">
+                               <option value="S">S</option>
+                               <option value="M">M</option>
+                               <option value="L">L</option>
+                               <option value="XL">XL</option>
+                                </select>
+                                </div>
+                        <div class="product-meta">
+                            <span class="price">$76,000</span>
+                            <button class="btn-add-cart" 
+                              data-id="p6" 
+                              data-name="Pijama de lotso" 
+                              data-price="76000" 
+                              data-img="imagenes/pijama2.png">
+                              <i class="fas fa-shopping-cart"></i> Añadir al Carrito
+                            </button>
+                        </div>
+                    </div>
+            </div>
+
+            <div class="product-card catalog-item" data-category="pijamas">
+               <div class="product-img-container">
+                        <img src="imagenes/pijama4.png" alt="Pijama de Mafalda">
+                    </div>
+                     <div class="product-thumbnails">
+            <img src="imagenes/pijama4.png" alt="Vista 1" class="thumb-img active">
+            <img src="imagenes/pijama4.png" alt="Vista 2" class="thumb-img">
+            <img src="imagenes/pijama4.png" alt="Vista 3" class="thumb-img">
+                    </div>
+               <div class="product-info">
+                        <h3>Pijama de Mafalda</h3>
+                        <p class="product-desc">Pijama fresca de dos piezas,
+                             diseño delicado.</p>
+                        <div class="product-options">
+                        <label>Talla:</label>
+                         <select class="product-size">
+                               <option value="S">S</option>
+                               <option value="M">M</option>
+                               <option value="L">L</option>
+                               <option value="XL">XL</option>
+                                </select>
+                                </div>
+                        <div class="product-meta">
+                            <span class="price">$76,000</span>
+                            <button class="btn-add-cart" 
+                              data-id="p7" 
+                              data-name="Pijama de Mafalda" 
+                              data-price="76000" 
+                              data-img="imagenes/pijama4.png">
+                              <i class="fas fa-shopping-cart"></i> Añadir al Carrito
+                            </button>
+                        </div>
+                    </div>
+            </div>
+
+            <div class="product-card catalog-item" data-category="pijamas">
+               <div class="product-img-container">
+                        <img src="imagenes/pijama3.png" alt="Pijama de Snoopy Tres piesas">
+                    </div>
+                     <div class="product-thumbnails">
+            <img src="imagenes/pijama3.png" alt="Vista 1" class="thumb-img active">
+            <img src="imagenes/pijama3.png" alt="Vista 2" class="thumb-img">
+            <img src="imagenes/pijama3.png" alt="Vista 3" class="thumb-img">
+                    </div>
+               <div class="product-info">
+                        <h3>Pijama de Snoopy Tres piesas</h3>
+                        <p class="product-desc">Pijama fresca de tres piezas,
+                             con buzo termico de pantalon y short en piel de durazno.</p>
+                        <div class="product-options">
+                        <label>Talla:</label>
+                         <select class="product-size">
+                               <option value="M">M</option>
+                               <option value="L">L</option>
+                               <option value="XL">XL</option>
+                                </select>
+                                </div>
+                        <div class="product-meta">
+                            <span class="price">$102,000</span>
+                            <button class="btn-add-cart" 
+                              data-id="p8" 
+                              data-name="Pijama de Snoopy Tres piesas" 
+                              data-price="102000" 
+                              data-img="imagenes/pijama3.png">
+                              <i class="fas fa-shopping-cart"></i> Añadir al Carrito
+                            </button>
+                        </div>
+                    </div>
+            </div>
+
+                        <div class="product-card catalog-item" data-category="pijamas">
+               <div class="product-img-container">
+                        <img src="imagenes/pijama6.png" alt="Pijama de lotso Tres piesas">
+                    </div>
+                     <div class="product-thumbnails">
+            <img src="imagenes/pijama6.png" alt="Vista 1" class="thumb-img active">
+            <img src="imagenes/pijama6.png" alt="Vista 2" class="thumb-img">
+            <img src="imagenes/pijama6.png" alt="Vista 3" class="thumb-img">
+                    </div>
+               <div class="product-info">
+                        <h3>Pijama de lotso Tres piesas</h3>
+                        <p class="product-desc">Pijama fresca de tres piezas,
+                             con buzo termico de pantalon y short en piel de durazno.</p>
+                        <div class="product-options">
+                        <label>Talla:</label>
+                         <select class="product-size">
+                               <option value="M">M</option>
+                               <option value="L">L</option>
+                               <option value="XL">XL</option>
+                                </select>
+                                </div>
+                        <div class="product-meta">
+                            <span class="price">$102,000</span>
+                            <button class="btn-add-cart" 
+                              data-id="p9" 
+                              data-name="Pijama de lotso Tres piesas" 
+                              data-price="102000" 
+                              data-img="imagenes/pijama6.png">
+                              <i class="fas fa-shopping-cart"></i> Añadir al Carrito
+                            </button>
+                        </div>
+                    </div>
+            </div>
+
+            <div class="product-card catalog-item" data-category="pijamas">
+               <div class="product-img-container">
+                        <img src="imagenes/pijama5.png" alt="Pijama de lucifer Tres piesas">
+                    </div>
+                     <div class="product-thumbnails">
+            <img src="imagenes/pijama5.png" alt="Vista 1" class="thumb-img active">
+            <img src="imagenes/pijama5.png" alt="Vista 2" class="thumb-img">
+            <img src="imagenes/pijama5.png" alt="Vista 3" class="thumb-img">
+                    </div>
+               <div class="product-info">
+                        <h3>Pijama de lucifer Tres piesas</h3>
+                        <p class="product-desc">Pijama fresca de tres piezas,
+                             con buzo termico de pantalon y short en piel de durazno.</p>
+                        <div class="product-options">
+                        <label>Talla:</label>
+                         <select class="product-size">
+                               <option value="M">M</option>
+                               <option value="L">L</option>
+                               <option value="XL">XL</option>
+                                </select>
+                                </div>
+                        <div class="product-meta">
+                            <span class="price">$102,000</span>
+                            <button class="btn-add-cart" 
+                              data-id="p10" 
+                              data-name="Pijama de lucifer Tres piesas" 
+                              data-price="102000" 
+                              data-img="imagenes/pijama5.png">
+                              <i class="fas fa-shopping-cart"></i> Añadir al Carrito
+                            </button>
+                        </div>
+                    </div>
+            </div>
+
+            <div class="product-card catalog-item" data-category="otros">
+                <div class="product-img-container">
+                    <img src="imagenes/agenda1.png" alt="Agendas de One Piece">
+                </div>
+                <div class="product-thumbnails">
+                    <img src="imagenes/agenda1.png" alt="agenda 1" class="thumb-img active" onclick="changeImage(this)">
+                    <img src="imagenes/agenda2.png" alt="agenda 2" class="thumb-img" onclick="changeImage(this)">  
+                    <img src="imagenes/agenda3.png" alt="agenda 3" class="thumb-img" onclick="changeImage(this)"> 
+                    <img src="imagenes/agenda4.png" alt="agenda 4" class="thumb-img" onclick="changeImage(this)">      
+                </div>
+                <div class="product-info">
+                    <h3>Agendas de One Piece</h3>
+                    <p class="product-desc">¡Lleva el poder del Rey de los Piratas a tus apuntes! Agendas personalizadas de alta calidad con tus personajes favoritos de One Piece. Perfectas para regalar o coleccionar.☠️🌊</p>
+                    
+                    <div class="product-options">
+                        <label>Portada:</label>
+                        <select class="product-size" required>
+                            <option value="" disabled selected>Elegir diseño de portada</option>
+                            <option value="Diseño Luffy Rey">Diseño: Luffy Rey de los Piratas (Foto 1)</option>
+                            <option value="Diseño Tripulación Sombrero de Paja">Diseño: Tripulación Sombrero de Paja (Foto 2)</option>
+                            <option value="Diseño Logo Calavera">Diseño: Logo Calavera Clásico (Foto 3)</option>
+                            <option value="Diseño Poster Recompensa">Diseño: Póster de Recompensa (Foto 4)</option>
+                        </select>
+                    </div>
+
+                    <div class="product-meta">
+                        <span class="price">$19,000</span>
+                        <button class="btn-add-cart" 
+                          data-id="p11" 
+                          data-name="Agendas de One Piece" 
+                          data-price="19000" 
+                          data-img="imagenes/agenda1.png">
+                          <i class="fas fa-shopping-cart"></i> Añadir al Carrito
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="product-card catalog-item" data-category="otros">
+                <div class="product-img-container">
+                    <img src="imagenes/bolso1.png" alt="Bolso Peluche Stitch">
+                </div>
+                <div class="product-thumbnails">
+                    <img src="imagenes/bolso1.png" alt="Bolso Stitch con Pato" class="thumb-img active" onclick="changeImage(this)">
+                    <img src="imagenes/bolso2.png" alt="Bolso peluche Stitch" class="thumb-img" onclick="changeImage(this)">         
+                </div>
+                <div class="product-info">
+                    <h3>Bolso de Peluche Stitch</h3>
+                    <p class="product-desc">¡Lleva la ternura del experimento 626 contigo! El bolso de peluche de Stitch es espacioso, súper suave e ideal para darle un toque divertido a tu outfit diario. Contiene correa ajustable. Tarjeta de regalo incluida. 💙✨</p>
+                    
+                    <!-- Alineado con la estructura que tu script ya reconoce -->
+                    <div class="product-options">
+                        <label>Diseño:</label>
+                        <select class="product-size" required>
+                            <option value="" disabled selected>Elegir presentación</option>
+                            <option value="Stitch con Pato">Stitch con Pato de Peluche (Foto 1)</option>
+                            <option value="Stitch Clásico">Stitch Peluche Clásico (Foto 2)</option>
+                        </select>
+                    </div>
+
+                    <div class="product-meta">
+                        <span class="price">$45,000</span>
+                        <button class="btn-add-cart" 
+                          data-id="p12" 
+                          data-name="Bolso de Peluche Stitch" 
+                          data-price="65000" 
+                          data-img="imagenes/bolso1.png">
+                          <i class="fas fa-shopping-cart"></i> Añadir al Carrito
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="product-card catalog-item" data-category="peluches">
+                <div class="product-img-container">
+                    <img src="imagenes/pinguino1.png" alt="Llaveros de Peluche Pingüino con Disfraz">
+                </div>
+                <div class="product-thumbnails">
+                    <img src="imagenes/pinguino1.png" alt="Pingüino Abejita" class="thumb-img active" onclick="changeImage(this)">
+                    <img src="imagenes/pinguino2.png" alt="Pingüino Gorro y Bufanda" class="thumb-img" onclick="changeImage(this)">  
+                    <img src="imagenes/pinguino3.png" alt="Pingüino Moña" class="thumb-img" onclick="changeImage(this)"> 
+                    <img src="imagenes/pinguino4.png" alt="Pingüino Pescador" class="thumb-img" onclick="changeImage(this)">      
+                </div>
+                <div class="product-info">
+                    <h3>Llavero Pingüinos con Disfraz Kawaii</h3>
+                    <p class="product-desc">¡La combinación más tierna del mundo!
+                         Lindos pingüinos de peluche súper suaves disfrazados de tus animales favoritos.
+                          Un detalle perfecto, esponjoso y único para regalar. 🐧💚</p>
+                    
+                    <div class="product-options">
+                        <label>Disfraz:</label>
+                        <select class="product-size" required>
+                            <option value="" disabled selected>Elegir modelo de disfraz</option>
+                            <option value="Disfraz Dinosaurio">Pingüino Abejita (Foto 1)</option>
+                            <option value="Disfraz Abejita">Pingüino Gorro y Bufanda (Foto 2)</option>
+                            <option value="Disfraz Ranita">Pingüino Moña Azul (Foto 3)</option>
+                            <option value="Disfraz Reno">Pingüino Pescador (Foto 4)</option>
+                        </select>
+                    </div>
+
+                    <div class="product-meta">
+                        <span class="price">$42,000</span>
+                        <button class="btn-add-cart" 
+                          data-id="p13" 
+                          data-name="Pingüino con Disfraz Kawaii" 
+                          data-price="42000" 
+                          data-img="imagenes/pinguino1.jpg">
+                          <i class="fas fa-shopping-cart"></i> Añadir al Carrito
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card catalog-item" data-category="peluches">
+                <div class="product-img-container">
+                        <img src="imagenes/pato1.png" alt="Pato con Moña">
+                    </div>
+                    <div class="product-thumbnails">
+            <img src="imagenes/pato1.png" alt="Vista 1" class="thumb-img active">
+            <img src="imagenes/pato2.png" alt="Vista 2" class="thumb-img">
+            
+            </div>
+                <div class="product-info">
+                    <h3>Pato con Moña</h3>
+                    <p class="product-desc">Si la felicidad tuviera forma, seguramente sería este patito. 🐥😍🥺</p>
+                    <div class="product-meta">
+                        <span class="price">$38,000</span>
+                       <button
+                       class="btn-add-cart"
+                       data-id="p14"
+                       data-name="Pato con Moña"
+                       data-price="38000"
+                     data-img="imagenes/pato1.png">
+                     <i class="fas fa-shopping-cart"></i> Añadir al Carrito
+                       </button>
+                    </div>
+                </div>
+            </div>
+            <div class="product-card catalog-item" data-category="otros">
+                    <div class="product-img-container">
+                        <img src="imagenes/WinniePooh1.png" alt="Llaveros de Winnie Pooh">
+                    </div>
+                    <div class="product-thumbnails">
+                        <img src="imagenes/WinniePooh1.png" alt="Vista 1" class="thumb-img active">
+                        <img src="imagenes/WinniePooh2.png" alt="Vista 1" class="thumb-img">
+                        <img src="imagenes/WinniPooh3.png" alt="Vista 2" class="thumb-img">
+                        <img src="imagenes/WinniPooh4.png" alt="Vista 3" class="thumb-img">
+                    </div>
+                    <div class="product-info">
+                        <h3>Llaveros de Winnie Pooh</h3>
+                        <p class="product-desc">Lleva un poquito de ternura contigo
+                         todos los días con estos adorables llaveros de Winnie Pooh
+                         y sus amigos.</p>
+                        <div class="product-options">
+                            <label>personaje:</label>
+                            <select class="product-size">
+                                <option value="WinniePooh1">WinniePooh</option>
+                                <option value="Eeyore">Eeyore</option>
+                                <option value="Tigger">Tigger</option>
+                                <option value="Piglet">Piglet</option>
+                            </select>
+                        </div>
+                        <div class="product-meta">
+                            <span class="price">$16.000</span>
+                            <button class="btn-add-cart" 
+                                data-id="p15" 
+                                data-name="Llaveros de Winnie Pooh" 
+                                data-price="16000" 
+                                data-img="imagenes/WinniePooh1.png">
+                                <i class="fas fa-shopping-cart"></i> Añadir al Carrito
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                 <div class="product-card catalog-item" data-category="otros">
+                <div class="product-img-container">
+                        <img src="imagenes/chumuelo1.png" alt="Chimuleo">
+                    </div>
+                    <div class="product-thumbnails">
+            <img src="imagenes/chumuelo1.png" alt="Vista 1" class="thumb-img active">
+            <img src="imagenes/chimuelo2.png" alt="Vista 2" class="thumb-img">
+            <img src="imagenes/chimuelo3.png" alt="Vista 2" class="thumb-img">
+            
+            </div>
+                <div class="product-info">
+                    <h3>Bolso de Chimuleo</h3>
+                    <p class="product-desc">Si amas a Chimuleo, prepárate para enamorarte de 
+                        este bolso de peluche super tierno y único. 🖤🥺🔥
+                    </p>
+                    <div class="product-meta">
+                        <span class="price">$54,000</span>
+                       <button
+                       class="btn-add-cart"
+                       data-id="p16"
+                       data-name="Bolso de Chimuelo"
+                       data-price="54000"
+                     data-img="imagenes/Chimuelo.png">
+                     <i class="fas fa-shopping-cart"></i> Añadir al Carrito
+                       </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </main>
+     <div class="cart-overlay" id="cartOverlay"></div>
+<div class="cart-panel" id="cartPanel">
+    <div class="cart-panel-header">
+        <h3>Tu Carrito 🧸</h3>
+        <button id="cart-close" style="background:none; border:none; font-size:1.2rem; cursor:pointer; color:#7A7A7A;">
+            <i class="fas fa-times"></i>
+        </button>
+    </div>
+    
+    <!-- Aquí es donde el JavaScript dibuja tus peluches o pijamas agregados -->
+    <div class="cart-items-container" id="cartItemsContainer">
+        <!-- El mensaje de 'carrito vacío' se meterá aquí automáticamente -->
+    </div>
+
+    <div class="cart-packaging-option" style="margin: 15px 0; padding: 12px; background: rgba(255, 133, 178, 0.05); border-radius: 12px; border: 1px dashed #FF85B2;">
+    <label style="display: flex; align-items: center; cursor: pointer; gap: 10px; font-size: 0.95rem; color: #333;">
+        <input type="checkbox" id="chk-gift-packaging" style="accent-color: #FF85B2; width: 18px; height: 18px;">
+        <span>✨ ¿Lo quieres con empaque de regalo? 💕</span>
+    </label>
+        </div>
+
+<div class="cart-panel-footer">
+        <div class="cart-summary">
+            <span>Total:</span>
+            <span id="cartTotalValue">$0</span>
+        </div>
+        <button id="btn-checkout-start" class="btn-add-cart" style="width:100%; padding:12px; border-radius:8px; background-color:#FF85B2; color:white; border:none; font-weight:600; cursor:pointer;" disabled>
+            Confirmar Pedido (WhatsApp)
+        </button>
+    </div>
+</div>
+
+    <div class="modal-overlay" id="checkoutModalOverlay">
+        <div class="modal-box">
+            <div class="modal-header">
+                <h3>Datos de Entrega</h3>
+                <button id="checkout-close" class="action-btn"><i class="fas fa-times"></i></button>
+            </div>
+            <form id="whatsappOrderForm" class="modal-form">
+                <div class="form-group">
+                    <label for="order-name">Nombre Completo *</label>
+                    <input type="text" id="order-name" required placeholder="Ej: Sara Gómez">
+                </div>
+                <div class="form-group">
+                    <label for="order-phone">Número de WhatsApp *</label>
+                    <input type="tel" id="order-phone" required placeholder="Ej: 3001234567">
+                </div>
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label for="order-city">Ciudad *</label>
+                        <input type="text" id="order-city" required placeholder="Ej: Pasto">
+                    </div>
+                    <div class="form-group">
+                        <label for="order-neighborhood">Barrio *</label>
+                        <input type="text" id="order-neighborhood" required placeholder="Ej: Las Mercedes">
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="order-address">Dirección de Residencia *</label>
+                    <input type="text" id="order-address" required placeholder="Ej: Calle 15 # 24-12">
+                </div>
+                <div class="form-group">
+                    <label for="order-method">Método de entrega preferido</label>
+                    <select id="order-method">
+                        <option value="Domicilio Local">Domicilio Local (Pasto)</option>
+                        <option value="Envío Nacional">Envío Nacional Seguro</option>
+                        <option value="Recogida en Tienda">Recojo Directo</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="order-obs">Observaciones Especiales (Opcional)</label>
+                    <textarea id="order-obs" rows="2" placeholder="Notas de personalización, colores preferidos..."></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary w-100">
+                    <i class="fab fa-whatsapp"></i> Generar Pedido en WhatsApp
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <div class="lightbox" id="globalLightbox">
+        <span class="lightbox-close">&times;</span>
+        <img class="lightbox-content" id="lightboxImg" src="" alt="Vista ampliada">
+    </div>
+
+    <a href="https://wa.me/573235237551?text=Hola%20,%20vi%20su%20catálogo%20en%20La%20Cositería%20y%20me%20gustaría%20recibir%20más%20información."
+   class="whatsapp-floating"
+   target="_blank"
+   rel="noopener"
+   aria-label="Contacto por WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+</a>
+
+<div class="quick-view" id="quickView">
+
+    <div class="quick-content">
+
+        <span class="close-quick">&times;</span>
+
+        <img id="quickImg">
+
+        <h2 id="quickTitle"></h2>
+
+        <h3 id="quickPrice"></h3>
+
+        <p id="quickDesc"></p>
+
+    </div>
+
+</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
